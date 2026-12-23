@@ -4,7 +4,7 @@ This repository is a fork of [diwennee/openreply](https://github.com/diwennee/op
 
 Every fork patch is temporary. When upstream ships a fix for the same problem, the fork drops its own code and uses upstream's fix, even if the fork's version is more complete. If upstream fixes only part of the problem, the fork keeps only the part upstream does not cover, built on upstream's structure.
 
-Last checked against upstream `1eb827b` on 2026-11-22.
+Last checked against upstream `553bd17` on 2026-12-23.
 
 ## How to use this file
 
